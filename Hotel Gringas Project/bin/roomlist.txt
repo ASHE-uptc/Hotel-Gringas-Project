@@ -1,0 +1,10 @@
+101,Single,100,true
+102,Double,200,true
+103,Single,120,false
+104,Double,220,true
+201,Suite,350,true
+202,Single,110,true
+203,Double,210,false
+301,Suite,400,true
+302,Single,130,true
+303,Double,250,true
